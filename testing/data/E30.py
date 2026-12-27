@@ -133,6 +133,23 @@ if a():
     a()
 #:
 
+#: E303:5:5
+def outer():
+    x = 1
+
+
+    # helper
+    def inner():
+        pass
+#: E303:5:5
+class C:
+    x = 1
+
+
+    # method
+
+    def method(self):
+        pass
 #: E306:3:5
 def a():
     x = 1
